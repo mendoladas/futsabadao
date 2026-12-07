@@ -1,0 +1,395 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --font-mono: 'Montserrat', monospace;
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Montserrat', sans-serif;
+    --font-body: 'Montserrat', sans-serif;
+    --theme-bg-start: #2a0815;
+    --theme-bg-end: #07243d;
+    --theme-accent: #f59e0b;
+    --theme-bg-start-rgb: 42, 8, 21;
+    --theme-bg-end-rgb: 7, 36, 61;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    scroll-behavior: smooth;
+  }
+
+  html, body, * {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  body {
+    background-color: var(--theme-bg-start, #052e16);
+    background-image:
+      radial-gradient(120% 120% at 20% 15%, var(--theme-bg-end, #021e0f) 0%, transparent 70%),
+      radial-gradient(100% 100% at 85% 85%, var(--theme-bg-start, #052e16) 0%, transparent 65%),
+      linear-gradient(145deg, var(--theme-bg-end, #021e0f) 0%, #081014 45%, var(--theme-bg-start, #052e16) 100%);
+    background-attachment: fixed;
+    color: #f6efe3;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 7, 16, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 178, 76, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 178, 76, 0.7);
+}
+
+/* FIFA Card Styles */
+.fcard-tier-bronze {
+  background: linear-gradient(165deg, #c98a4b 0%, #7a4620 70%);
+  color: #1c1116;
+  border-color: rgba(201, 138, 75, 0.7);
+}
+
+.fcard-tier-silver {
+  background: linear-gradient(165deg, #f0f4f8 0%, #9aa1a8 70%);
+  color: #1c1116;
+  border-color: rgba(220, 226, 235, 0.8);
+}
+
+.fcard-tier-gold {
+  background: linear-gradient(165deg, #ffe89a 0%, #c99a1e 70%);
+  color: #1c1116;
+  border-color: rgba(245, 203, 75, 0.85);
+}
+
+.fcard-tier-elite {
+  background: linear-gradient(165deg, #fff6cf 0%, #e6ac0e 65%);
+  color: #1c1116;
+  box-shadow: 0 0 35px rgba(230, 172, 14, 0.55), inset 0 0 0 2px rgba(255, 255, 255, 0.4);
+  border-color: rgba(255, 235, 140, 0.95);
+}
+
+/* ÍCONE: White & Bright Gold Marble Style (Image 1) */
+.fcard-tier-icon {
+  background: linear-gradient(165deg, #ffffff 0%, #f4f4f7 35%, #e6e8ee 70%, #d8dce6 100%);
+  color: #38290f;
+  box-shadow: 0 0 35px rgba(212, 175, 55, 0.45), 0 10px 25px rgba(0, 0, 0, 0.35), inset 0 0 0 2px rgba(246, 227, 157, 0.95), inset 0 0 14px rgba(255, 255, 255, 0.85);
+  border-color: #d4af37;
+}
+
+/* TOTW: Black & Pure Radiant Gold (Replaces old Icon styling) */
+.fcard-tier-totw {
+  background: linear-gradient(165deg, #262420 0%, #121110 45%, #050505 100%);
+  color: #f7e29b;
+  box-shadow: 0 0 35px rgba(217, 178, 76, 0.45), 0 10px 25px rgba(0, 0, 0, 0.5), inset 0 0 0 2px rgba(217, 178, 76, 0.75), inset 0 0 15px rgba(217, 178, 76, 0.2);
+  border-color: #d4af37;
+}
+
+/* TOTS: Team of the Season (Sapphire Blue, Electric Cyan, Gold Facets - Image 2) - RESERVADA */
+.fcard-tier-tots {
+  background: linear-gradient(165deg, #091e4a 0%, #041029 45%, #020817 100%);
+  color: #f0f9ff;
+  box-shadow: 0 0 40px rgba(14, 116, 244, 0.55), 0 10px 30px rgba(2, 6, 23, 0.7), inset 0 0 0 2px rgba(234, 179, 8, 0.85), inset 0 0 16px rgba(56, 189, 248, 0.45);
+  border-color: #3b82f6;
+}
+
+/* TOTM: Team of the Moments (Futuristic Cyberpunk Glitch, Emerald Neon & Electric Magenta Slices) */
+.fcard-tier-totm {
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(0, 245, 184, 0.28) 0%, transparent 65%),
+    radial-gradient(circle at 85% 45%, rgba(236, 72, 153, 0.22) 0%, transparent 50%),
+    linear-gradient(165deg, #021815 0%, #030c10 38%, #010406 100%);
+  color: #e6fff8;
+  box-shadow:
+    0 0 35px rgba(0, 245, 184, 0.45),
+    0 0 16px rgba(236, 72, 153, 0.35),
+    0 12px 30px rgba(0, 0, 0, 0.8),
+    inset 0 0 0 2px rgba(0, 245, 184, 0.85),
+    inset 0 0 20px rgba(0, 245, 184, 0.25);
+  border-color: #00f5b8;
+}
+
+/* EVENTO: Customizable Gradient Fade with Ambient Edge Glow */
+.fcard-tier-evento {
+  color: #fcf6e8;
+  box-shadow: 0 0 35px rgba(217, 178, 76, 0.35), 0 10px 25px rgba(0, 0, 0, 0.4), inset 0 0 0 2px rgba(255, 255, 255, 0.4), inset 0 0 14px rgba(0, 0, 0, 0.35);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* CRAQUE DA PARTIDA (MOTM / FUT CHAMPIONS): Deep Burgundy/Bordeaux & Champagne Gold Metallic */
+.fcard-tier-motm {
+  background: linear-gradient(165deg, #460913 0%, #2e050c 45%, #190206 100%);
+  color: #fff7ed;
+  box-shadow: 0 0 35px rgba(190, 24, 45, 0.45), 0 0 16px rgba(212, 175, 55, 0.35), 0 12px 30px rgba(0, 0, 0, 0.65), inset 0 0 0 2px rgba(246, 229, 148, 0.95), inset 0 0 14px rgba(212, 175, 55, 0.25);
+  border-color: #d4af37;
+}
+
+/* CARTA DA SURPRESA: Violet Galaxy Nebula, Amethyst Crystals & Gold Mechanical Shield */
+@keyframes surpriseMysticPulse {
+  0%, 100% {
+    box-shadow: 0 0 35px rgba(217, 70, 239, 0.6), 0 10px 30px rgba(0, 0, 0, 0.8), inset 0 0 0 2px rgba(232, 121, 249, 0.95), inset 0 0 18px rgba(168, 85, 247, 0.5);
+    border-color: #d946ef;
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 55px rgba(168, 85, 247, 0.85), 0 0 28px rgba(244, 114, 182, 0.7), 0 12px 35px rgba(0, 0, 0, 0.9), inset 0 0 0 2px #f472b6, inset 0 0 24px rgba(217, 70, 239, 0.8);
+    border-color: #f472b6;
+    transform: scale(1.012);
+  }
+}
+
+.fcard-tier-surprise {
+  background: linear-gradient(165deg, #2a084c 0%, #17042a 45%, #0c0116 100%);
+  color: #fae8ff;
+  border-color: #d946ef;
+  animation: surpriseMysticPulse 3.5s ease-in-out infinite;
+  position: relative;
+}
+
+.fcard-surprise-overlay {
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  background: radial-gradient(circle at 50% 40%, rgba(42, 8, 76, 0.72) 0%, rgba(23, 4, 42, 0.82) 55%, rgba(12, 1, 22, 0.9) 100%);
+  border: 1px solid rgba(244, 114, 182, 0.35);
+  transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.35s ease;
+}
+
+.fcard-tier-surprise:hover .fcard-surprise-overlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Pitch styling */
+.soccer-pitch {
+  background: repeating-linear-gradient(0deg, #245831, #245831 40px, #286036 40px, #286036 80px);
+}
+
+/* ========================================================
+   AUTHENTIC FUT GEOMETRIC SHIELD CUT & EDGES
+   ======================================================== */
+.fut-shield-cut {
+  clip-path: polygon(
+    14px 0%,
+    calc(100% - 14px) 0%,
+    100% 16px,
+    100% calc(100% - 24px),
+    calc(100% - 22px) calc(100% - 6px),
+    50% 100%,
+    22px calc(100% - 6px),
+    0% calc(100% - 24px),
+    0% 16px
+  );
+}
+
+.fut-mini-shield-cut {
+  clip-path: polygon(
+    8px 0%,
+    calc(100% - 8px) 0%,
+    100% 9px,
+    100% calc(100% - 14px),
+    calc(100% - 12px) calc(100% - 4px),
+    50% 100%,
+    12px calc(100% - 4px),
+    0% calc(100% - 14px),
+    0% 9px
+  );
+}
+
+/* ========================================================
+   BRUSHED METALLIC BADGES (OURO ESCOVADO & PLATINA)
+   ======================================================== */
+.metallic-badge-gold {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0.2) 0%, transparent 50%, rgba(0,0,0,0.15) 100%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.08) 0px, rgba(255,255,255,0.08) 1px, transparent 1px, transparent 3px),
+    linear-gradient(135deg, #d4af37 0%, #fef08a 25%, #b4861e 50%, #fef9c3 75%, #855e0c 100%);
+  border: 1px solid rgba(254, 240, 138, 0.95);
+  box-shadow:
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.9),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.5),
+    0 2px 5px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.metallic-badge-platinum {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0.3) 0%, transparent 50%, rgba(0,0,0,0.15) 100%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.08) 0px, rgba(255,255,255,0.08) 1px, transparent 1px, transparent 3px),
+    linear-gradient(135deg, #e2e8f0 0%, #ffffff 28%, #94a3b8 50%, #f8fafc 72%, #475569 100%);
+  border: 1px solid rgba(255, 255, 255, 0.98);
+  box-shadow:
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.45),
+    0 2px 5px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.5);
+}
+
+.metallic-badge-bronze {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0.2) 0%, transparent 50%, rgba(0,0,0,0.2) 100%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 3px),
+    linear-gradient(135deg, #a87463 0%, #fbd5c8 25%, #7c4839 50%, #fed7aa 75%, #582b20 100%);
+  border: 1px solid rgba(254, 215, 170, 0.85);
+  box-shadow:
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.7),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.5),
+    0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.metallic-badge-totm {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0.35) 0%, transparent 50%, rgba(0,0,0,0.25) 100%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.1) 0px, rgba(255,255,255,0.1) 1px, transparent 1px, transparent 3px),
+    linear-gradient(135deg, #059669 0%, #00f5b8 35%, #047857 60%, #6ee7b7 85%, #064e3b 100%);
+  border: 1px solid #6ee7b7;
+  box-shadow:
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.5),
+    0 0 10px rgba(0, 245, 184, 0.4);
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+/* ========================================================
+   IRIDESCENT HOLOGRAPHIC FOIL OVERLAYS (ULTIMATE TEAM STYLE)
+   ======================================================== */
+@keyframes holographicFoilShimmer {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+.holographic-foil-spectrum {
+  background: linear-gradient(
+    115deg,
+    transparent 12%,
+    rgba(255, 255, 255, 0.05) 20%,
+    rgba(255, 95, 162, 0.26) 30%,
+    rgba(147, 51, 234, 0.28) 40%,
+    rgba(6, 182, 212, 0.32) 50%,
+    rgba(250, 204, 21, 0.32) 60%,
+    rgba(255, 95, 162, 0.26) 70%,
+    rgba(255, 255, 255, 0.05) 80%,
+    transparent 90%
+  );
+  background-size: 220% 220%;
+  mix-blend-mode: color-dodge;
+  pointer-events: none;
+}
+
+.holographic-prismatic-sheen {
+  background-image:
+    radial-gradient(circle at var(--foil-x, 50%) var(--foil-y, 50%), rgba(255, 255, 255, 0.55) 0%, rgba(255, 95, 162, 0.35) 18%, rgba(6, 182, 212, 0.35) 35%, rgba(250, 204, 21, 0.25) 50%, transparent 72%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 2px, transparent 2px, transparent 6px);
+  mix-blend-mode: color-dodge;
+  pointer-events: none;
+}
+
+/* ========================================================
+   MVP GOLD PARTICLES & RADIANT CROWN AURA (GPU ACCELERATED)
+   ======================================================== */
+@keyframes mvpGoldFloat {
+  0% {
+    transform: translate3d(0, 12px, 0) scale(0.3) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  80% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(0, -90px, 0) scale(1.1) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+@keyframes mvpGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.45), 0 0 40px rgba(234, 179, 8, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(245, 158, 11, 0.7), 0 0 65px rgba(250, 204, 21, 0.35);
+  }
+}
+
+.mvp-gold-particle {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffbeb 0%, #fde047 40%, #eab308 75%, transparent 100%);
+  box-shadow: 0 0 6px #fde047;
+  will-change: transform, opacity;
+  animation: mvpGoldFloat 2.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.mvp-card-radiance {
+  will-change: box-shadow;
+  animation: mvpGlowPulse 3s ease-in-out infinite;
+}
+
+@keyframes mvpSparkleSpin {
+  0% {
+    transform: translateZ(0) scale(0.2) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    transform: translateZ(0) scale(1.2) rotate(90deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateZ(0) scale(0.2) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+.mvp-sparkle-star {
+  position: absolute;
+  pointer-events: none;
+  will-change: transform, opacity;
+  animation: mvpSparkleSpin 2.4s ease-in-out infinite;
+}
+
+/* ========================================================
+   MOBILE RENDERING & SCROLL OPTIMIZATIONS
+   ======================================================== */
+.mobile-card-item {
+  contain: layout style;
+  content-visibility: auto;
+  contain-intrinsic-size: 180px 290px;
+}
+
+/* Smooth scrolling on mobile tabs */
+.touch-scroll-smooth {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  touch-action: pan-x;
+}
+

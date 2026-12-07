@@ -1,0 +1,8 @@
+{
+  "name": "Futsabadão",
+  "description": "Aplicativo de futebol para montagem de times, cartas com OVR e atributos, escalação, placar ao vivo, histórico, chat e autenticação Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

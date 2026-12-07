@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+# Lockfiles pesados
+bun.lock
+bun.lockb
+bun.lock
+firebase-blueprint.json
+node_modules/
+dist/
+build/
